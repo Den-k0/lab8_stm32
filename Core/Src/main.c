@@ -91,6 +91,8 @@ int main(void)
   MX_SPI1_Init();
   /* USER CODE BEGIN 2 */
 
+  	// Test comment
+
     // Створюємо структуру для налаштувань акселерометра
     LIS3DSH_InitTypeDef myAccConfigDef;
 
